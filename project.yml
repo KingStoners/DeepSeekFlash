@@ -1,0 +1,24 @@
+
+name: DeepSeekFlash
+
+options:
+  bundleIdPrefix: com.deepseekflash
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  DeepSeekFlash:
+    type: application
+    platform: iOS
+    sources:
+      - DeepSeekFlash
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deepseekflash.app
+        PRODUCT_NAME: DeepSeekFlash
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: DeepSeek Flash
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+        CODE_SIGNING_ALLOWED: NO
